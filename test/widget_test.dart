@@ -656,7 +656,7 @@ void main() {
     await tester.pageBack();
     await tester.pumpAndSettle();
     await dokun(tester, 'Kullanım Koşulları');
-    expect(find.text('3. Yaş ve veli izni'), findsOneWidget);
+    expect(find.text('2. Veri'), findsOneWidget);
   });
 
   test('Koşulların sürümü metindeki tarihle aynıdır', () {

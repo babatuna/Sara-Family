@@ -5,6 +5,12 @@ Sara Security'nin aile uygulaması Sara Family'nin **arayüz sürümü**. Flutte
 Bu depo uygulamanın görünen yüzünü içerir: giriş ve kayıt ekranları, aile sayfası,
 görevler, harita görünümü, ayarlar, temalar ve efektler.
 
+## Veri
+
+Bu vitrin sürümü **hiçbir veri toplamaz, saklamaz ve aktarmaz**. Sunucuya bağlanmaz,
+internet izni yoktur, reklam veya analiz aracı içermez. Yalnızca tema gibi görünüm
+tercihleri telefonun içinde kalır.
+
 ## Bu sürümde olmayanlar
 
 Bu açık sürüm **hiçbir sunucuya bağlanmaz**. Giriş, kayıt ve aile işlemleri

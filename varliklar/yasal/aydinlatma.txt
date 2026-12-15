@@ -1,73 +1,26 @@
-Son güncelleme: 12 Aralık 2026
+Son güncelleme: 15 Aralık 2026
 
-Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi uyarınca seni bilgilendirmek içindir. Onay istemez.
+Bu metin Sara Family'nin vitrin sürümü içindir.
 
 ## 1. Veri sorumlusu
 Tuna Uçar (Sara Security), Kars
 destek@sarasecurity.com.tr
 
-## 2. Hangi veriyi, neden ve neye dayanarak işliyoruz
-- E-posta adresin: hesabını açmak, giriş yapmanı sağlamak, adresin sana ait olduğunu doğrulamak, şifre yenileme kodu ve güvenlik bildirimleri göndermek ve aile üyelerinin birbirini tanıması için. Hukuki sebep: sözleşmenin kurulması ve ifası (KVKK m. 5/2-c).
-- Şifren: giriş yapmanı sağlamak için. Şifrenin kendisi değil, yalnızca geri çevrilemeyen özeti saklanır. Hukuki sebep: sözleşmenin ifası (m. 5/2-c).
-- Google ile giriş: yalnızca bu yolu seçersen Google bize e-posta adresini ve Google hesabının numarasını iletir. Şifreni, kişilerini veya başka bir bilgini almayız. Seni tanıyıp giriş yapmanı sağlamak için. Hukuki sebep: sözleşmenin ifası (m. 5/2-c).
-- Doğrulama uygulaması: açarsan kodları denetlemek için gereken gizli anahtar şifreli olarak, kurtarma kodların ise yalnızca özet olarak saklanır. Hesabını korumak için. Hukuki sebep: sözleşmenin ifası (m. 5/2-c).
-- Doğum tarihin: yaşına uygun hesap açmak, 18 yaşından küçüklerin aile kurmasını önlemek için. Ailendekilere gösterilmez. Hukuki sebep: sözleşmenin kurulması ve ifası (m. 5/2-c).
-- Aile bilgilerin: ismin, ailenin adı, ailedeki rolün (yetişkin veya çocuk), davet kayıtları, günlük görevler, ek süre istekleri ve aile bildirimleri. Aile grubunu çalıştırmak için. Hukuki sebep: sözleşmenin ifası (m. 5/2-c).
-- Pil durumu: telefonunun pil yüzdesi ve şarjda olup olmadığı. Ailenin sana ulaşıp ulaşamayacağını bilmesi ve pil azalınca yetişkinlere haber vermek için. Hukuki sebep: sözleşmenin ifası (m. 5/2-c).
-- Konumun: yalnızca paylaşımı açarsan, uygulama kapalıyken de alınan son konumun, zamanı ve içinde bulunduğun güvenli bölge. Telefonun konum gönderemiyorsa bunun nedeni de (örneğin konum izninin kapalı olması) ailene gösterilir. Aile haritası ve güvenli bölge bildirimleri için. Hukuki sebep: açık rızan (m. 5/1). Rızanı ayrı bir ekranda isteriz, vermezsen diğer özellikler çalışmaya devam eder.
-- Sara Connect: açarsan telefonun, yakındaki aile telefonlarının tanıyabilmesi için Bluetooth üzerinden sürekli değişen, adını içermeyen bir iz yayar. Aile üyelerinin yakınlığı yalnızca telefonda hesaplanır, sunucuya gönderilmez. Dosyalar şifrelenip doğrudan telefondan telefona gider, sunucudan geçmez. Hukuki sebep: sözleşmenin ifası (m. 5/2-c).
-- Oturum kayıtların: açık oturumlarını, telefonlarının markasını ve modelini, son kullanım zamanlarını. Oturumunu tanımak ve hesabının nerelerde açık olduğunu sana gösterebilmek için. Hukuki sebep: sözleşmenin ifası (m. 5/2-c).
-- Koşulları kabul kaydın: kabul ettiğin sürüm ve zamanı, anlaşmayı gösterebilmek için. Hukuki sebep: bir hakkın tesisi, kullanılması veya korunması (m. 5/2-e).
-- IP adresin ve giriş denemelerin: şifre tahmin saldırılarını önlemek ve sunucuyu korumak için. Deneme kayıtlarında IP ve e-posta yalnızca özet olarak tutulur. Hukuki sebep: meşru menfaat (m. 5/2-f).
+## 2. Hangi veriyi işliyoruz
+Hiçbirini. Bu sürüm kişisel veri toplamaz, saklamaz ve işlemez.
+- Sunucuya bağlanmaz. Yazdığın e-posta ve şifre gibi bilgiler hiçbir yere gönderilmez.
+- Konum, rehber, fotoğraf, mikrofon, Bluetooth ve uygulama kullanım bilgisi alınmaz.
+- Reklam, analiz veya izleme aracı içermez.
+- Uygulamanın internet izni yoktur.
 
-Yalnızca çocuk hesaplarında:
-- Ekran süresi: yetişkinin belirlediği günlük sınır ve o gün telefonun kaç dakika kullanıldığı. Sınırı uygulamak ve yetişkine göstermek için. Hukuki sebep: sözleşmenin ifası (m. 5/2-c) ve çocuğun korunmasına ilişkin meşru menfaat (m. 5/2-f).
-- Uygulama süreleri: o gün bir dakikadan uzun kullanılan uygulamaların adı ve kaçar dakika kullanıldığı. Yetişkinin, çocuğun telefonda zamanını nasıl geçirdiğini görüp yaşına uygun sınır koyabilmesi için. Gönderilmeden önce çocuğa uygulamada ayrıca bildirilir. Hukuki sebep: çocuğun korunmasına ilişkin meşru menfaat (m. 5/2-f).
-- Koruma durumu: gereken izinlerin açık olup olmadığı ve telefondan son haber alınan zaman. Korumanın çalıştığını yetişkine göstermek için. Hukuki sebep: aynı.
+## 3. Aktarım
+Yurt içine veya yurt dışına hiçbir veri aktarılmaz. Harita sağlayıcısına, Google'a veya başka bir üçüncü kişiye bilgi iletilmez.
 
-Uygulamaların içinde ne yapıldığı, yazışmalar, aramalar ve ziyaret edilen siteler toplanmaz. Yetişkin hesaplarında uygulama süresi toplanmaz.
+## 4. Telefonunda kalanlar
+Seçtiğin tema, renk ve yazı boyutu gibi görünüm tercihleri yalnızca telefonunda saklanır, bize ulaşmaz. Uygulamayı silince bunlar da silinir.
 
-Bu sürüm rehber, mesaj, fotoğraf veya mikrofon verisi toplamaz. Reklam ve izleme aracı içermez.
+## 5. Hakların
+6698 sayılı KVKK'nın 11. maddesindeki hakların saklıdır. Soruların için destek@sarasecurity.com.tr adresine yazabilirsin.
 
-## 3. Nasıl topluyoruz
-Verileri, uygulamaya yazdığın bilgilerden, telefonunun pil, ekran, kullanım ve izin verdiysen konum servislerinden ve uygulamanın sunucuyla kurduğu internet bağlantısından elektronik yolla toplarız.
-
-## 4. Kimlerle paylaşıyoruz
-- Ailendeki üyeler: e-posta adresini ve rolünü, aile grubunun çalışması için görebilir. Çocuğun ekran süresini, uygulama sürelerini ve koruma durumunu yalnızca ailedeki yetişkinler ve çocuğun kendisi görür.
-- Ailendeki üyeler, açtıysan konumunu ve pil durumunu da görür.
-- Harita sağlayıcısı: harita resimleri yurt dışındaki OpenStreetMap sunucularından indirilir. Bu sırada IP adresin ve baktığın harita bölgesi oraya iletilir. Adın, hesabın ve konum bilgin gönderilmez.
-- Google: yalnızca Google ile girmeyi seçersen, giriş sayfası Google'ın yurt dışındaki sunucularında açılır. Google, Sara Family'ye giriş yaptığını ve IP adresini görür. Aile bilgilerin, konumun veya ekran süren Google'a gönderilmez.
-- Barındırma hizmeti sağlayıcımız: uygulamanın verileri ve e-postaları onun Türkiye'deki sunucularında tutulur ve iletilir.
-- Yetkili kamu kurumları: yalnızca kanunun zorunlu kıldığı hallerde.
-
-Verilerini satmayız ve reklam amacıyla paylaşmayız.
-
-## 5. Ne kadar saklıyoruz
-- Hesap, aile ve koşulları kabul kayıtları: hesabın açık olduğu sürece.
-- Konum ve pil: yalnızca son değer tutulur. Paylaşımı kapatınca veya aileden çıkınca konumun hemen silinir.
-- Aile bildirimleri, ek süre istekleri ve tamamlanan görevler: yaklaşık bir hafta.
-- Ekran süresi ve uygulama süreleri: yalnızca son gün tutulur, geçmiş günler saklanmaz. Çocuk aileden çıkınca silinir.
-- Oturum kaydı: çıkış yapana kadar. 90 gün kullanılmayan oturum kapanır.
-- Kayıt ve şifre yenileme kodu: 15 dakika geçerlidir. Hesap açılmadan önce e-posta adresinin yalnızca özeti tutulur.
-- Google bağlantısı ve doğrulama uygulaması kaydı: hesabın açık olduğu veya sen kapatana kadar. Yarım kalan Google girişleri 15 dakika geçerlidir.
-- Deneme kayıtları: bir gün geçerlidir.
-
-Süresi dolan kayıtlar düzenli temizlikte silinir. Hesabını sildiğinde hesabına bağlı kayıtlar uygulamanın veritabanından hemen silinir. Barındırma yedekleri ve sunucu günlükleri kendi süreleri dolana kadar bir süre daha kalabilir.
-
-## 6. Çocukların verileri
-Çocuk hesabı velinin veya vasinin bilgisi ve izniyle açılmalıdır. Çocuktan da yalnızca yukarıdaki veriler alınır. Veli veya vasi, çocuğunun verileri hakkında bilgi ve silme isteyebilir. Aile içindeki çocuk hesabını silmek için önce bir yetişkin çocuğu aileden çıkarmalıdır.
-
-## 7. Hakların
-KVKK'nın 11. maddesi uyarınca şunları isteyebilirsin:
-- Verinin işlenip işlenmediğini öğrenmek ve buna ilişkin bilgi istemek.
-- İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenmek.
-- Yurt içinde veya yurt dışında verinin aktarıldığı üçüncü kişileri bilmek.
-- Eksik veya yanlış verinin düzeltilmesini istemek.
-- Kanundaki şartlar çerçevesinde verinin silinmesini veya yok edilmesini istemek.
-- Düzeltme ve silmenin verinin aktarıldığı kişilere bildirilmesini istemek.
-- Yalnızca otomatik sistemlerle yapılan analiz sonucu aleyhine çıkan bir sonuca itiraz etmek.
-- Kanuna aykırı işleme nedeniyle uğradığın zararın giderilmesini istemek.
-
-## 8. Nasıl başvurursun
-Konum rızanı Harita sayfasından istediğin zaman geri alabilirsin. Çocuk hesabında bunu ailedeki bir yetişkin yapar.
-Hesabını ve verilerini uygulamadaki Ayarlar > "Hesap ve gizlilik" sayfasından kendin silebilirsin. Diğer istekler için hesabındaki e-posta adresinden destek@sarasecurity.com.tr adresine yaz. En geç 30 gün içinde yanıt veririz. Yanıtı yetersiz bulursan Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsin.
+## 6. Uygulamanın tamamı
+Sara Family'nin tam sürümünün aydınlatma metni ayrıdır: https://sarasecurity.com.tr/sara-family-gizlilik.html
