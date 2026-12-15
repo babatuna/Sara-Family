@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Uygulama her zaman açık temadadır, koyu tema için ayrı stil yoktur. -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowSplashScreenBackground">@color/acilis_zemin</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/acilis_logo</item>
+    </style>
+    <style name="NormalTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">@color/acilis_zemin</item>
+    </style>
+</resources>

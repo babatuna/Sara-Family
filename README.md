@@ -1,2 +1,29 @@
-# Sara-Family
-**Sara Family** keeps your family connected, informed, and safe. Track family members’ real-time locations and battery levels, manage your children’s screen time, and set customizable usage limits for a healthier and safer digital experience.
+# Sara Family
+
+Sara Security'nin aile uygulaması Sara Family'nin **arayüz sürümü**. Flutter ile yazıldı.
+
+Bu depo uygulamanın görünen yüzünü içerir: giriş ve kayıt ekranları, aile sayfası,
+görevler, harita görünümü, ayarlar, temalar ve efektler.
+
+## Bu sürümde olmayanlar
+
+Bu açık sürüm **hiçbir sunucuya bağlanmaz**. Giriş, kayıt ve aile işlemleri
+"Bu açık sürüm sunucuya bağlanmaz" uyarısıyla durur. Şunların ekranları olsa da çalışan kısımları bu depoda yer almaz:
+
+- Sunucu (API ve veritabanı)
+- Ekran süresi sınırı, uygulama süreleri ve silme koruması
+- Arka planda konum paylaşımı ve güvenli bölgeler
+- Sara Connect (Bluetooth ile telefon ekleme ve dosya gönderme)
+- Google ile giriş
+
+Uygulamanın tamamı için: https://sarasecurity.com.tr
+
+## Çalıştırma
+
+    flutter pub get
+    flutter test
+    flutter run
+
+## Lisans
+
+Tüm hakları saklıdır. Kod yalnızca incelemek için açıktır, ayrıntı için `LICENSE`.

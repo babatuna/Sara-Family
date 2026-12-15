@@ -1,0 +1,53 @@
+Sürüm: 6 (12 Aralık 2026)
+
+## 1. Taraflar ve konu
+Bu koşullar, Sara Family uygulamasını Sara Security adıyla sunan Tuna Uçar (Kars, destek@sarasecurity.com.tr) ile uygulamada hesap açan kişi arasındadır. Hesap açarken koşulları kabul etmiş olursun.
+
+## 2. Hizmet
+Sara Family, aile üyelerinin bir aile grubunda buluşmasını sağlar. Bu sürümde hesap açabilir, aile oluşturabilir, davet koduyla bir aileye katılabilir, çocuk hesapları için günlük ekran süresi belirleyebilir, günlük görevler ekleyebilir, açık rızanla konumunu ailenle paylaşabilir, aile bildirimleri alabilir ve Sara Connect ile yakındaki aile telefonlarına Bluetooth üzerinden dosya gönderebilirsin. Gönderdiğin dosyalardan sen sorumlusun; başkasına ait içerikleri izinsiz gönderme. Yeni özellikler eklendiğinde bu metinler güncellenir ve gereken izinler ayrıca istenir.
+
+Ekran süresi dolunca çocuğun telefonu bir kilit ekranıyla kapanır. Telefonla arama, 112 ve Sara Family açık kalır. Ailedeki yetişkinler, çocuğun o gün hangi uygulamayı ne kadar kullandığını görebilir. Silme koruması açıkken uygulama çocuğun telefonundan doğrudan silinemez. Yetişkin çocuğu aileden çıkarınca süre sınırı ve koruma kalkar.
+
+## 3. Yaş ve veli izni
+- Aile grubunu 18 yaşını doldurmuş bir veli veya vasi oluşturmalıdır.
+- Doğum tarihini doğru girmelisin. Sonradan değiştirilemez.
+- 18 yaşından küçükler uygulamayı yalnızca velisinin veya vasisinin izniyle kullanabilir.
+- Aileye çocuk ekleyen yetişkin, çocuğun velisi veya vasisi olduğunu ya da onun iznini aldığını beyan eder.
+- Ekran süresi ve silme koruması yalnızca çocuk hesapları içindir. Başka bir yetişkinin telefonunu kısıtlamak veya izlemek için kullanılamaz.
+- Yetişkin, uygulamayı ve ne işe yaradığını çocuğa yaşına uygun biçimde anlatmalıdır.
+
+## 4. Hesabın
+- Doğru ve sana ait bir e-posta adresi kullan. Hesap açarken adresine gelen kodu girmen gerekir.
+- Google hesabınla da giriş yapabilirsin. Google'ın kendi koşulları ayrıca geçerlidir.
+- Doğrulama uygulamasını açarsan kurtarma kodlarını güvenli bir yerde sakla. Telefonunu ve kodları birlikte kaybedersen hesabına yeniden girmen mümkün olmayabilir.
+- Davet kodlarını yalnızca ilgili kişiyle paylaş, şifreni kimseye verme.
+- Hesabının izinsiz kullanıldığını düşünüyorsan şifreni yenile ve bize haber ver.
+
+## 5. Yapılmaması gerekenler
+- Başka bir yetişkini bilgisi ve rızası olmadan izlemek veya aileye eklemek.
+- Başkasının adına hesap açmak ya da hesabına izinsiz girmek.
+- Uygulamayı hukuka aykırı bir amaçla kullanmak, güvenliğini aşmaya veya çalışmasını bozmaya çalışmak.
+
+Bu kurallara aykırı kullanımda hesabını askıya alabilir veya kapatabiliriz. Acil bir risk yoksa önce sana haber veririz.
+
+## 6. Ücret
+Bu sürüm ücretsizdir. İleride ücretli bir plan sunulursa fiyatı ve koşulları önceden gösterilir, açık onayın olmadan senden ücret alınmaz.
+
+## 7. Hizmetin sınırları
+Uygulama geliştirme aşamasındadır. Kesinti ve hata olabilir. Ekran süresi ve silme koruması telefonun ayarlarından kapatılabilir, kesin bir engel değildir. Konum yanlış veya eski olabilir, bildirimler gecikebilir veya hiç ulaşmayabilir. Sara Family ve "Yardım çağır" düğmesi acil yardım hizmeti değildir. Acil durumda 112'yi ara. Uygulama, velinin çocuk üzerindeki gözetiminin yerini tutmaz.
+
+Kastımızdan veya ağır kusurumuzdan doğan sorumluluğumuz ve tüketici olarak kanundan doğan hakların saklıdır.
+
+## 8. Aileden ayrılma ve hesabı kapatma
+Yetişkinler aileden istedikleri zaman ayrılabilir. Çocuk hesabı, bir yetişkin onu aileden çıkarmadan ayrılamaz ve silinemez. Son yetişkin ayrılırsa aile dağılır.
+
+Hesabını istediğin zaman uygulamadaki Ayarlar > "Hesap ve gizlilik" sayfasından silebilirsin. Ailedeki son yetişkin hesabını silerse aile grubu da silinir ve çocuk hesapları ailesiz kalır.
+
+## 9. Değişiklikler
+Koşullarda önemli bir değişiklik olursa yürürlüğe girmeden önce uygulamada veya e-postayla bildiririz. Yeni koşulları kabul etmezsen hesabını silebilirsin.
+
+## 10. Uygulanacak hukuk
+Bu koşullara Türkiye Cumhuriyeti hukuku uygulanır. Tüketiciler, kanundaki sınırlar içinde tüketici hakem heyetlerine ve tüketici mahkemelerine başvurabilir.
+
+## 11. İletişim
+destek@sarasecurity.com.tr
