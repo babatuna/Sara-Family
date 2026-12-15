@@ -1,8 +1,21 @@
 Telif Hakkı (c) 2026 Tuna Uçar (Sara Security). Tüm hakları saklıdır.
 
-Bu depodaki kaynak kodu yalnızca incelemek için yayımlanmıştır. Sara Security'nin
-yazılı izni olmadan kopyalanamaz, değiştirilemez, dağıtılamaz, satılamaz ve başka
-bir uygulamada kullanılamaz. "Sara Family" ve "Sara Security" adları ile logoları
-Sara Security'ye aittir.
+Bu depodaki kaynak kodu yalnızca incelemek için yayımlanmıştır. Bu bir açık
+kaynak lisansı değildir. Sahibinin yazılı izni olmadan kod kopyalanamaz,
+değiştirilemez, dağıtılamaz, satılamaz ve başka bir yazılımda kullanılamaz.
+Depoyu GitHub üzerinde görüntülemek ve GitHub'ın kendi kuralları içinde
+çatallamak (fork) bu izinlerden sayılmaz.
+
+Üçüncü taraf parçalar kendi lisanslarına tabidir ve bu bildirimin kapsamı
+dışındadır:
+- varliklar/yazi/SpaceGrotesk.ttf: SIL Open Font License 1.1 (varliklar/yazi/OFL.txt)
+- Flutter ve pubspec.yaml içindeki paketler: her birinin kendi lisansı
+- Harita görüntüleri: © OpenStreetMap katkıcıları, uygulamada belirtildiği gibi
+
+SORUMLULUK REDDİ: Yazılım "olduğu gibi" sunulur. Açık veya örtülü hiçbir
+garanti verilmez. Bu depodaki kodun kullanımından doğan hiçbir zarardan
+sahibi sorumlu tutulamaz. Bu depodaki sürüm bir sunucuya bağlanmaz, kişisel
+veri toplamaz ve gerçek ailelerin güvenliği için kullanılmak üzere
+tasarlanmamıştır.
 
 İzin istekleri için: destek@sarasecurity.com.tr
